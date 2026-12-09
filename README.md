@@ -1,3 +1,10 @@
+## ⚠️ Fraction is not actively maintained
+
+> [!CAUTION]
+> **SendAI does not use Fraction in any production system. Use it at your own risk.** The mainnet program ID and past audit listed below do not imply ongoing support or security updates.
+>
+> **No bug bounty:** SendAI does not offer rewards for vulnerability reports about Fraction. The previous bounty terms in [SECURITY.md](./SECURITY.md) no longer apply.
+
 <div align="center">
 
 # Fraction
