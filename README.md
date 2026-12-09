@@ -3,7 +3,7 @@
 > [!CAUTION]
 > **SendAI does not use Fraction in any production system. Use it at your own risk.** The mainnet program ID and past audit listed below do not imply ongoing support or security updates.
 >
-> **Bug bounty reports:** SendAI evaluates reports case by case under its [security policy](./SECURITY.md). Submitting a report does not guarantee a reward.
+> **No bug bounty:** SendAI does not offer rewards for vulnerability reports about Fraction. The previous bounty terms in [SECURITY.md](./SECURITY.md) no longer apply.
 
 <div align="center">
 
